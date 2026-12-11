@@ -1,2 +1,8 @@
-
-*.csv
+@'
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+'@ | Add-Content -Encoding utf8 .gitignore
