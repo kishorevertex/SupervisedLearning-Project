@@ -1,9 +1,7 @@
-@(
-  "*.csv"
-  ".ipynb_checkpoints/"
-  "__pycache__/"
-  "*.pyc"
-  ".venv/"
-  "venv/"
-  ".env"
-) | Set-Content -Encoding utf8 .gitignore
+*.csv
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
